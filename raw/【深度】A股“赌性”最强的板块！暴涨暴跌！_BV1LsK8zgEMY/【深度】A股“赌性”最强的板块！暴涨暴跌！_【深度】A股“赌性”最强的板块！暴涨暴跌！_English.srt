@@ -1,0 +1,911 @@
+1
+00:00:01,240 --> 00:00:02,960
+A few days ago, the A-share market was hit by a Black Swan event.
+
+2
+00:00:02,960 --> 00:00:04,160
+causing the market to plummet sharply
+
+3
+00:00:04,160 --> 00:00:07,060
+while the entire market was still in a panic, searching for the cause of the oil price drop
+
+4
+00:00:07,060 --> 00:00:09,860
+the semiconductor sector had already taken the hardest hit
+
+5
+00:00:09,860 --> 00:00:12,820
+with the semiconductor index falling by as much as 3% on the day
+
+6
+00:00:12,820 --> 00:00:14,340
+Many followers are very curious
+
+7
+00:00:14,340 --> 00:00:16,120
+why every time the market takes a big dip
+
+8
+00:00:16,120 --> 00:00:17,940
+the semiconductor sector always seems to be the sacrificial lamb
+
+9
+00:00:17,940 --> 00:00:19,780
+and why retail investors keep getting hurt
+
+10
+00:00:19,780 --> 00:00:21,100
+yet still continue to invest in it
+
+11
+00:00:21,100 --> 00:00:23,580
+Buying semiconductors can be even more addictive than buying lottery tickets.
+
+12
+00:00:23,580 --> 00:00:26,220
+Is it a hard technology with extremely high technical barriers?
+
+13
+00:00:26,220 --> 00:00:28,960
+Or is it a high-risk playground for capital speculation?
+
+14
+00:00:28,960 --> 00:00:30,800
+Trust me, it only takes 5 minutes.
+
+15
+00:00:30,800 --> 00:00:33,740
+I can help you decipher the ups and downs of the semiconductor industry chain.
+
+16
+00:00:33,740 --> 00:00:36,220
+To understand the fundamental logic behind semiconductor investments.
+
+17
+00:00:36,220 --> 00:00:37,750
+Definition of Semiconductors.
+
+18
+00:00:37,750 --> 00:00:39,910
+We all recognize the three words in 'semiconductors',
+
+19
+00:00:39,910 --> 00:00:41,650
+but truly understanding them is not easy.
+
+20
+00:00:41,650 --> 00:00:43,320
+Especially for those with a humanities background.
+
+21
+00:00:43,320 --> 00:00:45,440
+Semiconductors are actually materials with electrical conductivity
+
+22
+00:00:45,440 --> 00:00:47,860
+that falls between conductors and insulators.
+
+23
+00:00:47,860 --> 00:00:51,260
+Their most significant feature is the ability to alter their conductivity through human control.
+
+24
+00:00:51,260 --> 00:00:54,320
+The primary application is in the manufacturing of various electronic components.
+
+25
+00:00:54,320 --> 00:00:55,300
+They are crucial
+
+26
+00:00:55,300 --> 00:00:57,660
+because these components serve as the heart of smartphones, computers,
+
+27
+00:00:57,660 --> 00:01:00,300
+cars, home appliances, and all smart devices.
+
+28
+00:01:00,300 --> 00:01:03,379
+When we talk about investing in the semiconductor industry,
+
+29
+00:01:03,379 --> 00:01:05,839
+it's not just about a single segment,
+
+30
+00:01:05,839 --> 00:01:07,840
+but the entire semiconductor supply chain.
+
+31
+00:01:07,840 --> 00:01:09,120
+from upstream raw materials
+
+32
+00:01:09,120 --> 00:01:10,020
+lithography equipment
+
+33
+00:01:10,020 --> 00:01:13,920
+to midstream chip design and manufacturing, and downstream packaging and testing applications
+
+34
+00:01:13,920 --> 00:01:15,500
+it encompasses several specialized sectors
+
+35
+00:01:15,500 --> 00:01:19,480
+you can simply think of it as investing in the entire process from sand to silicon chips
+
+36
+00:01:19,480 --> 00:01:19,900
+industry
+
+37
+00:01:19,900 --> 00:01:21,120
+second, investment rationale
+
+38
+00:01:21,120 --> 00:01:24,560
+why does the semiconductor sector frequently trend on social media
+
+39
+00:01:24,560 --> 00:01:26,860
+the enthusiasm for semiconductor investments is intense
+
+40
+00:01:26,860 --> 00:01:29,260
+it's not purely driven by sentiment; research suggests
+
+41
+00:01:29,260 --> 00:01:31,780
+The fundamental logic behind investing in the semiconductor industry comes down to three points.
+
+42
+00:01:31,780 --> 00:01:33,200
+First, robust demand.
+
+43
+00:01:33,200 --> 00:01:35,420
+How much potential does an industry really have for development?
+
+44
+00:01:35,420 --> 00:01:36,880
+Not supply.
+
+45
+00:01:36,880 --> 00:01:37,800
+As long as the demand is strong enough,
+
+46
+00:01:37,800 --> 00:01:39,200
+the supply will eventually catch up.
+
+47
+00:01:39,200 --> 00:01:40,560
+And the demand for semiconductors is astonishingly high.
+
+48
+00:01:40,560 --> 00:01:43,220
+From the smartphones we all carry,
+
+49
+00:01:43,220 --> 00:01:45,100
+to the smart cars running around the streets.
+
+50
+00:01:46,980 --> 00:01:49,560
+With more and more smart home devices in our homes
+
+51
+00:01:49,560 --> 00:01:51,289
+which one can do without semiconductors?
+
+52
+00:01:51,289 --> 00:01:53,089
+Not to mention the emerging field of artificial intelligence,
+
+53
+00:01:53,089 --> 00:01:53,709
+big data,
+
+54
+00:01:53,709 --> 00:01:54,869
+and the Internet of Things.
+
+55
+00:01:54,869 --> 00:01:57,089
+The demand for chip performance and quantity
+
+56
+00:01:57,089 --> 00:01:57,609
+let me just say,
+
+57
+00:01:57,609 --> 00:02:00,520
+is growing exponentially each year, which is no exaggeration.
+
+58
+00:02:00,520 --> 00:02:01,200
+NVIDIA,
+
+59
+00:02:01,200 --> 00:02:02,840
+owing to its unique position in the industry
+
+60
+00:02:02,840 --> 00:02:04,800
+with the huge potential demand in the market
+
+61
+00:02:04,800 --> 00:02:06,300
+investors have set high expectations
+
+62
+00:02:06,300 --> 00:02:08,670
+it was hyped to a P/E ratio of 200 that year
+
+63
+00:02:08,670 --> 00:02:10,130
+second-tier domestic alternatives
+
+64
+00:02:10,130 --> 00:02:12,290
+against the backdrop of the ongoing US-China rivalry
+
+65
+00:02:12,290 --> 00:02:14,620
+the value of these four words has been steadily rising
+
+66
+00:02:14,620 --> 00:02:16,300
+it seems that just mentioning domestic alternatives
+
+67
+00:02:16,300 --> 00:02:18,760
+implies a correct investment stance
+
+68
+00:02:18,760 --> 00:02:19,540
+for policy support
+
+69
+00:02:19,540 --> 00:02:20,180
+there is policy support
+
+70
+00:02:20,180 --> 00:02:20,820
+To provide subsidies
+
+71
+00:02:20,820 --> 00:02:21,520
+To offer subsidies
+
+72
+00:02:21,520 --> 00:02:22,740
+This unprecedented support
+
+73
+00:02:22,740 --> 00:02:24,260
+Has reduced the risks for industry development
+
+74
+00:02:24,260 --> 00:02:26,300
+And has reassured investors
+
+75
+00:02:26,300 --> 00:02:28,860
+You can't just say this is all talk and no substance
+
+76
+00:02:28,860 --> 00:02:30,800
+Advanced technologies like semiconductors
+
+77
+00:02:30,800 --> 00:02:33,160
+Were indeed mostly controlled by foreign companies
+
+78
+00:02:33,160 --> 00:02:33,940
+But in recent years
+
+79
+00:02:33,940 --> 00:02:36,070
+The global trade landscape has been in flux
+
+80
+00:02:36,070 --> 00:02:37,610
+Geopolitical factors are ongoing
+
+81
+00:02:37,610 --> 00:02:41,340
+The trend towards localization and diversification of the semiconductor supply chain is becoming more evident
+
+82
+00:02:41,340 --> 00:02:43,260
+Good news keeps coming one after another
+
+83
+00:02:43,260 --> 00:02:45,360
+Although there is still a gap compared to the top level
+
+84
+00:02:45,360 --> 00:02:49,240
+It has already given people a glimpse of the rise of domestic semiconductors
+
+85
+00:02:49,240 --> 00:02:52,260
+Each breakthrough could lead to astonishing investment returns
+
+86
+00:02:52,260 --> 00:02:53,960
+The imagination space is fully stretched.
+
+87
+00:02:53,960 --> 00:02:55,980
+Investors are naturally very excited
+
+88
+00:02:55,980 --> 00:02:57,950
+Historical performance has been excellent
+
+89
+00:02:57,950 --> 00:02:58,990
+The industry's prospects are bright
+
+90
+00:02:58,990 --> 00:03:01,570
+Policy support is merely a sufficient but not necessary condition.
+
+91
+00:03:01,570 --> 00:03:03,970
+The key is whether it can generate enough excess returns.
+
+92
+00:03:03,970 --> 00:03:06,120
+Providing feedback to investors is the decisive factor.
+
+93
+00:03:06,120 --> 00:03:08,760
+This conductor has never let anyone down.
+
+94
+00:03:08,760 --> 00:03:10,600
+Niu Niu screened all the indices with tracking products since the establishment of the A-share market.
+
+95
+00:03:10,600 --> 00:03:12,460
+The one with the highest annualized return is the semiconductor index.
+
+96
+00:03:12,460 --> 00:03:15,030
+It even outperforms the legendary Warren Buffett,
+
+97
+00:03:15,030 --> 00:03:16,750
+who has an annualized return of 20%.
+
+98
+00:03:16,750 --> 00:03:19,370
+The semiconductor index has performed even better.
+
+99
+00:03:19,370 --> 00:03:21,390
+In the same period, the annualized return of the CSI 300 index
+
+100
+00:03:21,390 --> 00:03:23,030
+Only a meager 7%
+
+101
+00:03:23,030 --> 00:03:26,010
+So it's no wonder the market keeps hyping up the semiconductor sector
+
+102
+00:03:26,010 --> 00:03:27,030
+But it's suspicious that
+
+103
+00:03:27,030 --> 00:03:31,240
+why the Hexagonal Warrior is often labeled as a scumbag by the market
+
+104
+00:03:31,240 --> 00:03:32,900
+Three industry flaws
+
+105
+00:03:32,900 --> 00:03:34,760
+If you're already feeling pumped up
+
+106
+00:03:34,760 --> 00:03:35,600
+and eager to jump in
+
+107
+00:03:35,600 --> 00:03:38,180
+you need to stay calm and watch this part
+
+108
+00:03:38,180 --> 00:03:40,860
+because the semiconductor industry isn't as rosy as you might think
+
+109
+00:03:40,860 --> 00:03:42,680
+it has its fair share of significant issues
+
+110
+00:03:42,680 --> 00:03:45,020
+First and foremost is the roller-coaster-like volatility
+
+111
+00:03:45,020 --> 00:03:46,970
+which is a master at gauging the sentiment of the A-share market
+
+112
+00:03:46,970 --> 00:03:49,770
+Even the slightest ripple in the global supply chain
+
+113
+00:03:49,770 --> 00:03:51,320
+or an escalation in geopolitical tensions
+
+114
+00:03:51,320 --> 00:03:53,220
+or an unverified article
+
+115
+00:03:53,220 --> 00:03:55,260
+the semiconductor sector often behaves like a deadbeat
+
+116
+00:03:55,260 --> 00:03:57,030
+He quickly pulled up his pants and ran off.
+
+117
+00:03:57,030 --> 00:03:58,870
+But as soon as market sentiment improves
+
+118
+00:03:58,870 --> 00:04:01,430
+it can also offer you the thrill of soaring to new heights
+
+119
+00:04:01,430 --> 00:04:03,380
+making it both loved and hated by many investors
+
+120
+00:04:03,380 --> 00:04:05,200
+If the text isn't clear enough
+
+121
+00:04:05,200 --> 00:04:07,940
+take a look at the comparison chart below with the CSI 300
+
+122
+00:04:07,940 --> 00:04:09,329
+and it will become much clearer
+
+123
+00:04:09,329 --> 00:04:11,929
+investing in the semiconductor industry doesn't require a big heart
+
+124
+00:04:11,929 --> 00:04:13,430
+but rather two hearts
+
+125
+00:04:13,430 --> 00:04:15,690
+so investors who are very sensitive to volatility
+
+126
+00:04:15,690 --> 00:04:17,330
+might want to stick with broad-based indices
+
+127
+00:04:17,330 --> 00:04:20,360
+this guy really can't take any responsibility for you
+
+128
+00:04:20,360 --> 00:04:23,400
+additionally, while the semiconductor industry has a long-term optimistic growth trend
+
+129
+00:04:23,400 --> 00:04:25,540
+according to Niu Niu's informal statistics
+
+130
+00:04:25,540 --> 00:04:27,340
+Those losing money still make up the majority.
+
+131
+00:04:27,340 --> 00:04:28,840
+Especially individual stock investors.
+
+132
+00:04:28,840 --> 00:04:30,320
+The main reasons aren't hard to understand.
+
+133
+00:04:30,320 --> 00:04:32,250
+The semiconductor industry is a mixed bag.
+
+134
+00:04:32,250 --> 00:04:34,590
+And its profit stability is notoriously poor.
+
+135
+00:04:34,590 --> 00:04:35,950
+The industry has a high technical barrier.
+
+136
+00:04:35,950 --> 00:04:37,050
+R&D investment is substantial.
+
+137
+00:04:37,050 --> 00:04:39,050
+Many companies invest heavily to catch up with advanced processes.
+
+138
+00:04:39,050 --> 00:04:40,840
+They spend billions on R&D every year.
+
+139
+00:04:40,840 --> 00:04:42,740
+The rate of spending is comparable to a money-guzzling beast.
+
+140
+00:04:42,740 --> 00:04:45,120
+Take, for instance, a startup focusing on AI chips.
+
+141
+00:04:47,190 --> 00:04:48,650
+Even if their product successfully hits the market,
+
+142
+00:04:48,650 --> 00:04:50,570
+it might be quickly overshadowed by competitors due to rapid technological advancements.
+
+143
+00:04:50,570 --> 00:04:52,510
+There are also companies that appear to have limitless potential,
+
+144
+00:04:52,510 --> 00:04:54,310
+but in reality, they are solely supported by hype and buzzwords.
+
+145
+00:04:54,310 --> 00:04:56,510
+Once their performance is debunked,
+
+146
+00:04:56,510 --> 00:04:57,690
+their stock prices can plummet immediately,
+
+147
+00:04:57,690 --> 00:04:59,080
+leaving investors with significant losses.
+
+148
+00:04:59,080 --> 00:05:00,800
+Moreover, the risk of technological obsolescence looms like the sword of Damocles.
+
+149
+00:05:03,950 --> 00:05:05,150
+In the semiconductor industry
+
+150
+00:05:05,150 --> 00:05:07,210
+today's king might become tomorrow's iron
+
+151
+00:05:07,210 --> 00:05:10,280
+take Elpida, the former DRAM giant, for instance
+
+152
+00:05:10,280 --> 00:05:12,420
+due to failing to keep up with the 3D technology trend
+
+153
+00:05:12,420 --> 00:05:16,080
+it plummeted from industry leader to bankruptcy and acquisition in just a few years
+
+154
+00:05:16,080 --> 00:05:17,080
+for companies
+
+155
+00:05:17,080 --> 00:05:19,980
+betting on the wrong technology can result in total loss
+
+156
+00:05:19,980 --> 00:05:21,360
+and for investors
+
+157
+00:05:21,360 --> 00:05:23,460
+backing the wrong company could lead to overnight obsolescence
+
+158
+00:05:23,460 --> 00:05:25,630
+all investments would then turn to nothing
+
+159
+00:05:25,630 --> 00:05:28,810
+So, investing in individual stocks within an industry still requires great caution.
+
+160
+00:05:28,810 --> 00:05:30,800
+If you have a high tolerance for drawdowns,
+
+161
+00:05:30,800 --> 00:05:32,080
+and you want the returns from the industry,
+
+162
+00:05:32,080 --> 00:05:34,620
+but don’t want to take on the risk of a single stock failing,
+
+163
+00:05:34,620 --> 00:05:38,240
+then a semiconductor index fund is clearly a safer alternative.
+
+164
+00:05:38,240 --> 00:05:39,680
+To avoid any promotional bias,
+
+165
+00:05:39,680 --> 00:05:41,840
+you can search for the relevant keywords yourself.
+
+166
+00:05:41,840 --> 00:05:43,820
+Choose a semiconductor index fund with low management fees,
+
+167
+00:05:43,820 --> 00:05:44,900
+a moderate size,
+
+168
+00:05:44,900 --> 00:05:48,030
+and a long track record.
+
+169
+00:05:48,030 --> 00:05:50,950
+Semiconductors are clearly a cyclical industry.
+
+170
+00:05:50,950 --> 00:05:54,100
+The seesaw effect of overcapacity and shortages has always been present.
+
+171
+00:05:54,100 --> 00:05:56,340
+So when we look at the valuation of the semiconductor index,
+
+172
+00:05:56,340 --> 00:05:58,990
+we often use the price-to-book ratio rather than the price-to-earnings ratio.
+
+173
+00:05:58,990 --> 00:06:00,390
+The cost of building semiconductor plants is high,
+
+174
+00:06:00,390 --> 00:06:01,270
+and the cycle is long,
+
+175
+00:06:01,270 --> 00:06:03,670
+making it difficult for companies to accurately predict market demand.
+
+176
+00:06:03,670 --> 00:06:05,550
+Once the demand for a certain type of chip surges,
+
+177
+00:06:05,550 --> 00:06:07,010
+a new shortage emerges.
+
+178
+00:06:07,010 --> 00:06:08,460
+Companies then ramp up production aggressively.
+
+179
+00:06:08,460 --> 00:06:09,580
+But when demand falls back
+
+180
+00:06:09,580 --> 00:06:11,400
+it plunges into the quagmire of overcapacity
+
+181
+00:06:11,400 --> 00:06:13,460
+price wars leave everyone battered and bruised
+
+182
+00:06:13,460 --> 00:06:15,100
+The profit margin has been severely compressed
+
+183
+00:06:15,100 --> 00:06:17,220
+this cyclical fluctuation in supply and demand
+
+184
+00:06:17,220 --> 00:06:19,740
+also adds a significant level of uncertainty for investors
+
+185
+00:06:19,740 --> 00:06:21,450
+Alright, to wrap things up
+
+186
+00:06:21,450 --> 00:06:24,350
+the semiconductor industry is undoubtedly a high-growth, premium sector
+
+187
+00:06:24,350 --> 00:06:27,200
+As the global digital and intelligent transformation accelerates,
+
+188
+00:06:27,200 --> 00:06:29,160
+its future prospects are bright
+
+189
+00:06:29,160 --> 00:06:31,440
+The A-share market is likely to give birth to
+
+190
+00:06:31,440 --> 00:06:33,830
+many industry giants with massive market capitalizations
+
+191
+00:06:33,830 --> 00:06:36,810
+However, this industry has its unique speculative nature
+
+192
+00:06:36,810 --> 00:06:38,250
+due to its technology-intensive
+
+193
+00:06:38,250 --> 00:06:39,720
+and capital-intensive characteristics
+
+194
+00:06:39,720 --> 00:06:43,340
+companies often focus on cutting-edge technologies and future trends
+
+195
+00:06:43,340 --> 00:06:45,900
+grand narratives on a billion-dollar scale are commonplace
+
+196
+00:06:45,900 --> 00:06:48,200
+These stories, though filled with imagination
+
+197
+00:06:48,200 --> 00:06:50,340
+they can also be overwhelming
+
+198
+00:06:50,340 --> 00:06:52,000
+if investors don’t think critically
+
+199
+00:06:52,000 --> 00:06:52,740
+Following trends blindly
+
+200
+00:06:52,740 --> 00:06:54,700
+then losing money is just a matter of time
+
+201
+00:06:54,700 --> 00:06:56,320
+Additionally, when investing in the semiconductor industry
+
+202
+00:06:56,320 --> 00:06:57,900
+keeping a close eye on valuations is crucial
+
+203
+00:06:57,900 --> 00:06:59,580
+facing the high volatility of the semiconductor sector
+
+204
+00:06:59,580 --> 00:07:02,900
+you can base your daily investments on NiuNiu’s valuation and the 4% investment rule
+
+205
+00:07:02,900 --> 00:07:05,940
+Gradually set up positions when the market undervalues The Unknown Artist.
+
+206
+00:07:05,940 --> 00:07:07,880
+due to the significant fluctuations in the semiconductor industry
+
+207
+00:07:07,880 --> 00:07:11,309
+there will be periods when highly cost-effective buying opportunities arise
+
+208
+00:07:11,309 --> 00:07:13,869
+so investors just need to be patient and wait
+
+209
+00:07:13,869 --> 00:07:15,609
+Opportunities to buy low are always available
+
+210
+00:07:15,609 --> 00:07:17,039
+Don't rush into anything
+
+211
+00:07:17,039 --> 00:07:18,999
+Meanwhile, strictly control your position size
+
+212
+00:07:18,999 --> 00:07:21,900
+For industry indices with significant volatility like semiconductors
+
+213
+00:07:21,900 --> 00:07:23,840
+it's not advisable to allocate too much of your portfolio to them
+
+214
+00:07:23,840 --> 00:07:27,299
+It’s recommended that they make up no more than 15% of your total portfolio
+
+215
+00:07:27,299 --> 00:07:30,099
+This way, you can reap the benefits when the industry is on the rise
+
+216
+00:07:30,099 --> 00:07:32,619
+and effectively manage risks when volatility hits
+
+217
+00:07:32,619 --> 00:07:34,560
+ensuring the robustness of your investment portfolio
+
+218
+00:07:34,560 --> 00:07:36,020
+Surviving in the capital market is key
+
+219
+00:07:36,020 --> 00:07:38,420
+What's truly important always outweighs short-term profits.
+
+220
+00:07:38,420 --> 00:07:39,560
+After all, when we look back at history,
+
+221
+00:07:39,560 --> 00:07:40,540
+the real winners,
+
+222
+00:07:40,540 --> 00:07:45,690
+are always those long-term thinkers who approach with a sense of reverence.
+
+223
+00:07:45,690 --> 00:07:48,510
+That's all the content for this video.
+
+224
+00:07:48,510 --> 00:07:49,490
+If you find it helpful,
+
+225
+00:07:49,490 --> 00:07:51,380
+Please send some Danmu (Bullet Comments) of '666' to cheer up.
+
+226
+00:07:51,380 --> 00:07:52,220
+I’m 006,
+
+227
+00:07:52,220 --> 00:07:54,160
+I only share the practical content that you can't find elsewhere.
+
+228
+00:07:54,160 --> 00:07:56,100
+I'll be waiting for you in the comments section.

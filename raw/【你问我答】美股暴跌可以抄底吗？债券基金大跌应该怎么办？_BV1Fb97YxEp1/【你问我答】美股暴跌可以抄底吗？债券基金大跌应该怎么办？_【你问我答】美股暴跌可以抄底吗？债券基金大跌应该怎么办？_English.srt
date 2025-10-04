@@ -1,0 +1,979 @@
+1
+00:00:01,020 --> 00:00:03,680
+Today, to all the digital shareholders of NiuNiu Media,
+
+2
+00:00:03,680 --> 00:00:04,580
+I have an announcement to make.
+
+3
+00:00:04,580 --> 00:00:06,840
+Your hired employee, NiuNiu,
+
+4
+00:00:06,840 --> 00:00:09,180
+is planning to launch a new segment experimentally,
+
+5
+00:00:09,180 --> 00:00:10,850
+called 'Ask Me Anything'.
+
+6
+00:00:10,850 --> 00:00:12,330
+Here’s the background:
+
+7
+00:00:12,330 --> 00:00:15,830
+The content I usually update is mostly in-depth science popularization and investment research.
+
+8
+00:00:15,830 --> 00:00:17,770
+Whether it truly qualifies as in-depth,
+
+9
+00:00:17,770 --> 00:00:18,560
+is debatable.
+
+10
+00:00:18,560 --> 00:00:21,880
+After all, everyone's level of knowledge and professional skills varies.
+
+11
+00:00:21,880 --> 00:00:22,700
+Through chatting,
+
+12
+00:00:22,700 --> 00:00:25,820
+I know that among Niuniu's followers, there are quite a few university professors.
+
+13
+00:00:25,820 --> 00:00:27,680
+There was even a professor.
+
+14
+00:00:27,680 --> 00:00:30,200
+The content from my perspective is practical for them.
+
+15
+00:00:30,200 --> 00:00:32,370
+It might even come across as teaching fish to swim.
+
+16
+00:00:32,370 --> 00:00:34,710
+I always feel like something is a bit off.
+
+17
+00:00:34,710 --> 00:00:37,580
+But from the perspective of how knowledge is popularized and the logic of the content presentation,
+
+18
+00:00:41,200 --> 00:00:44,820
+They believe it has been beneficial for their course design.
+
+19
+00:00:44,820 --> 00:00:47,730
+Cough, cough, this is what they said, whether it's deep or not.
+
+20
+00:00:47,730 --> 00:00:49,030
+It mainly depends on personal perception.
+
+21
+00:00:49,030 --> 00:00:50,050
+But how long is it?
+
+22
+00:00:50,050 --> 00:00:51,400
+This is beyond doubt.
+
+23
+00:00:51,400 --> 00:00:54,000
+The content usually runs to four or five thousand words.
+
+24
+00:00:54,000 --> 00:00:56,260
+or a 10 to 15-minute video
+
+25
+00:00:56,260 --> 00:00:58,620
+While long-form content has its own advantages,
+
+26
+00:00:58,620 --> 00:00:59,880
+it also comes with some disadvantages.
+
+27
+00:00:59,880 --> 00:01:02,440
+Longer content requires a longer production cycle
+
+28
+00:01:02,440 --> 00:01:04,440
+which can lead to a lack of timeliness
+
+29
+00:01:04,440 --> 00:01:07,080
+for example, the recent significant drop in bond prices
+
+30
+00:01:07,080 --> 00:01:07,940
+whether to sell or not
+
+31
+00:01:07,940 --> 00:01:10,000
+and questions that can be answered in just a few sentences
+
+32
+00:01:10,000 --> 00:01:13,090
+making a long piece of content feels like using a cannon to swat a fly
+
+33
+00:01:13,090 --> 00:01:15,130
+so I’ve compiled the questions that many of you have been asking recently
+
+34
+00:01:15,130 --> 00:01:15,730
+the trending ones
+
+35
+00:01:15,730 --> 00:01:18,300
+and the more common issues in this segment
+
+36
+00:01:18,300 --> 00:01:20,960
+Each episode will feature two to three questions.
+
+37
+00:01:20,960 --> 00:01:23,880
+Each question will be thoroughly addressed in about two minutes.
+
+38
+00:01:23,880 --> 00:01:27,000
+We aim to strike a balance between timeliness and comprehensiveness.
+
+39
+00:01:27,000 --> 00:01:29,540
+Moreover, to distinguish the content for deeper insights,
+
+40
+00:01:29,540 --> 00:01:32,280
+we have specifically designed this column in a vertical format.
+
+41
+00:01:32,280 --> 00:01:35,780
+In line with everyone's daily habits of watching short video content
+
+42
+00:01:35,780 --> 00:01:39,240
+The specific questions will be presented at the beginning in the form of titles.
+
+43
+00:01:39,240 --> 00:01:41,300
+And the corresponding timelines will be marked.
+
+44
+00:01:41,300 --> 00:01:44,470
+Feel free to jump to the sections of interest.
+
+45
+00:01:44,470 --> 00:01:46,430
+If you all enjoy this segment,
+
+46
+00:01:46,430 --> 00:01:47,670
+I will keep it going.
+
+47
+00:01:47,670 --> 00:01:50,590
+You can write down the issues you've been following recently in this section.
+
+48
+00:01:50,590 --> 00:01:51,660
+the comment section of the video
+
+49
+00:01:51,660 --> 00:01:53,320
+Niu Niu will sort through them one by one.
+
+50
+00:01:53,320 --> 00:01:55,970
+I've compiled the content that everyone asks about the most into a video.
+
+51
+00:01:55,970 --> 00:01:59,870
+Of course, if this segment doesn't meet expectations,
+
+52
+00:01:59,870 --> 00:02:05,199
+I'll ask you to triple-combo it as soon as possible, okay?
+
+53
+00:02:05,199 --> 00:02:08,699
+Today, we're addressing the two questions our followers have been asking the most recently.
+
+54
+00:02:08,699 --> 00:02:09,819
+The U.S. stock market has taken a significant hit.
+
+55
+00:02:09,819 --> 00:02:11,290
+Is it a good time to buy now?
+
+56
+00:02:11,290 --> 00:02:13,230
+Looking at the Nasdaq Index Fund,
+
+57
+00:02:13,230 --> 00:02:15,500
+it has dropped by about 15% in this downturn.
+
+58
+00:02:15,500 --> 00:02:16,860
+There has been a slight rebound recently.
+
+59
+00:02:16,860 --> 00:02:18,700
+But for a broad-based index,
+
+60
+00:02:18,700 --> 00:02:21,290
+this magnitude of decline is quite substantial.
+
+61
+00:02:21,290 --> 00:02:23,330
+Moreover, many people have been purchasing the corresponding funds,
+
+62
+00:02:23,330 --> 00:02:26,190
+resulting in a premium of over 10% in net asset value.
+
+63
+00:02:26,190 --> 00:02:28,930
+That means a product clearly priced at ten yuan
+
+64
+00:02:28,930 --> 00:02:31,180
+would cost you eleven yuan to purchase
+
+65
+00:02:31,180 --> 00:02:34,560
+which led to the Nasdaq Index Fund
+
+66
+00:02:34,560 --> 00:02:37,970
+falling much more sharply than the Nasdaq Index itself
+
+67
+00:02:37,970 --> 00:02:38,950
+Even now
+
+68
+00:02:38,950 --> 00:02:41,130
+this premium hasn't completely vanished
+
+69
+00:02:41,130 --> 00:02:43,730
+showing just how frenzied the market was at the time
+
+70
+00:02:43,730 --> 00:02:44,650
+the sharp drop in U.S. stocks
+
+71
+00:02:44,650 --> 00:02:45,650
+didn't come as a surprise to Niu Niu
+
+72
+00:02:45,650 --> 00:02:49,520
+I know many investors view the U.S. stock market through rose-tinted glasses.
+
+73
+00:02:49,520 --> 00:02:51,860
+Some even treat it as a matter of faith.
+
+74
+00:02:51,860 --> 00:02:54,670
+It gives the illusion that it can rise indefinitely.
+
+75
+00:02:54,670 --> 00:02:56,630
+Looking at the historical trends of the U.S. stock market,
+
+76
+00:02:56,630 --> 00:02:58,230
+it has indeed had long bull markets and short bear markets.
+
+77
+00:02:58,230 --> 00:03:00,910
+However, under the influence of overly optimistic sentiment,
+
+78
+00:03:00,910 --> 00:03:02,740
+people tend to remember the long bulls,
+
+79
+00:03:02,740 --> 00:03:04,420
+and forget about the short bears,
+
+80
+00:03:04,420 --> 00:03:05,800
+even if the bears are short.
+
+81
+00:03:05,800 --> 00:03:09,340
+It can also cause significant short-term losses for those who buy at high prices.
+
+82
+00:03:09,340 --> 00:03:12,820
+I've also repeatedly warned about the risk of short-term pullbacks.
+
+83
+00:03:12,820 --> 00:03:14,580
+even in the annual review video
+
+84
+00:03:14,580 --> 00:03:18,240
+the first point was to be cautious of assets that had risen significantly over the past year,
+
+85
+00:03:18,240 --> 00:03:20,020
+including gold and bonds,
+
+86
+00:03:20,020 --> 00:03:20,580
+U.S. stocks,
+
+87
+00:03:20,580 --> 00:03:22,980
+and as we can see now, these warnings have all come true.
+
+88
+00:03:22,980 --> 00:03:24,720
+I believe that with the passage of time,
+
+89
+00:03:24,720 --> 00:03:26,260
+U.S. stocks will recover their losses.
+
+90
+00:03:26,260 --> 00:03:28,580
+It’s only a matter of time before it hits a new high.
+
+91
+00:03:28,580 --> 00:03:31,260
+But when an index keeps climbing steadily,
+
+92
+00:03:31,260 --> 00:03:32,920
+you jump in without hesitation,
+
+93
+00:03:32,920 --> 00:03:35,720
+all the while claiming to be a value investor.
+
+94
+00:03:35,720 --> 00:03:38,540
+But buying a highly valued index at a premium
+
+95
+00:03:38,540 --> 00:03:39,960
+is neither about value,
+
+96
+00:03:39,960 --> 00:03:41,440
+nor is it considered investing.
+
+97
+00:03:41,440 --> 00:03:42,960
+Whether a security is worth buying
+
+98
+00:03:42,960 --> 00:03:44,720
+comes down to two key criteria.
+
+99
+00:03:44,720 --> 00:03:47,440
+Whether it's a good investment and whether it's cheap enough
+
+100
+00:03:47,440 --> 00:03:49,160
+For the core indices of the US market
+
+101
+00:03:49,160 --> 00:03:50,360
+Such as the Nasdaq
+
+102
+00:03:50,360 --> 00:03:53,480
+The S&P 500 have been tested over nearly a century
+
+103
+00:03:53,480 --> 00:03:56,160
+The logic behind their long-term growth is well-documented
+
+104
+00:03:56,160 --> 00:04:00,120
+Even investment guru Warren Buffett has endorsed them multiple times in public
+
+105
+00:04:00,120 --> 00:04:03,700
+So the investment value of these indices shouldn't be overly questioned
+
+106
+00:04:03,700 --> 00:04:06,380
+The only thing to consider is whether they are overpriced
+
+107
+00:04:06,380 --> 00:04:08,920
+Our daily WeChat account updates the relevant valuations
+
+108
+00:04:08,920 --> 00:04:10,680
+Based on the current valuation data,
+
+109
+00:04:10,680 --> 00:04:12,340
+although the decline has been quite steep,
+
+110
+00:04:12,340 --> 00:04:14,380
+it still remains around the overvalued line.
+
+111
+00:04:14,380 --> 00:04:16,940
+It's also roughly where NiuNiu sold out in the last wave.
+
+112
+00:04:16,940 --> 00:04:19,040
+Although it missed the subsequent rapid rise,
+
+113
+00:04:19,040 --> 00:04:20,100
+there's no regret about it.
+
+114
+00:04:20,100 --> 00:04:23,320
+The end of any bull market is typically marked by significant gains,
+
+115
+00:04:23,320 --> 00:04:27,200
+but it's also when retail investors tend to lose the most money.
+
+116
+00:04:27,200 --> 00:04:30,340
+It's crucial to strictly adhere to your own established investment strategy.
+
+117
+00:04:30,340 --> 00:04:31,600
+Maybe we move slowly
+
+118
+00:04:31,600 --> 00:04:33,360
+but we should move steadily
+
+119
+00:04:33,360 --> 00:04:35,440
+Investing first considers risk
+
+120
+00:04:35,440 --> 00:04:36,500
+rather than returns
+
+121
+00:04:36,500 --> 00:04:39,820
+If the valuation can return to a reasonable or even slightly below reasonable level
+
+122
+00:04:39,820 --> 00:04:41,440
+that is, below the gray line
+
+123
+00:04:41,440 --> 00:04:43,000
+Niu Niu will do more following
+
+124
+00:04:43,000 --> 00:04:44,460
+Many people might wonder
+
+125
+00:04:44,460 --> 00:04:46,500
+Will there really be such a significant decline during this period?
+
+126
+00:04:46,500 --> 00:04:49,360
+Actually, there are three ways to return to a reasonable valuation.
+
+127
+00:04:49,360 --> 00:04:51,440
+One is a continued sharp drop in the index.
+
+128
+00:04:51,440 --> 00:04:52,380
+This would lower the valuation.
+
+129
+00:04:52,380 --> 00:04:55,020
+This is the most direct and easiest to understand.
+
+130
+00:04:55,020 --> 00:04:57,760
+The second way is for the index to oscillate or remain flat at high levels.
+
+131
+00:04:57,760 --> 00:05:00,480
+Valuations can be absorbed through the performance of blue-chip stocks.
+
+132
+00:05:00,480 --> 00:05:03,520
+The price-to-earnings ratio is the stock price divided by earnings per share.
+
+133
+00:05:03,520 --> 00:05:04,640
+Earnings go up,
+
+134
+00:05:04,640 --> 00:05:05,800
+even if the stock price falls.
+
+135
+00:05:05,800 --> 00:05:07,670
+The valuation will also come down.
+
+136
+00:05:07,670 --> 00:05:10,050
+The third and fastest method is
+
+137
+00:05:10,050 --> 00:05:13,250
+the combination of the first two factors, where performance growth absorbs the valuation.
+
+138
+00:05:13,250 --> 00:05:15,300
+And the index continues to plunge.
+
+139
+00:05:15,300 --> 00:05:16,360
+What exactly is happening,
+
+140
+00:05:16,360 --> 00:05:17,880
+we can keep a close eye on it.
+
+141
+00:05:17,880 --> 00:05:20,180
+Niu Niu just wants to emphasize again,
+
+142
+00:05:20,180 --> 00:05:24,160
+don't believe in the myth that any investment will only go up and never down.
+
+143
+00:05:24,160 --> 00:05:27,100
+The world isn't limited to the U.S. stock market for investments.
+
+144
+00:05:27,100 --> 00:05:31,660
+Choosing the right price is always the most crucial prerequisite for investment.
+
+145
+00:05:31,660 --> 00:05:32,760
+No exceptions.
+
+146
+00:05:32,760 --> 00:05:33,180
+Secondly,
+
+147
+00:05:33,180 --> 00:05:35,200
+What should we do if bonds keep falling?
+
+148
+00:05:35,200 --> 00:05:37,600
+The recent downturn isn't limited to the U.S. stock market.
+
+149
+00:05:37,600 --> 00:05:39,140
+The ongoing pullback in bonds
+
+150
+00:05:39,140 --> 00:05:41,280
+has also been causing many investors significant anxiety.
+
+151
+00:05:41,280 --> 00:05:43,700
+Given that the underlying assets of most wealth management products
+
+152
+00:05:43,700 --> 00:05:45,620
+are largely allocated to bonds.
+
+153
+00:05:45,620 --> 00:05:47,660
+So even if you bought wealth management products,
+
+154
+00:05:47,660 --> 00:05:48,980
+without directly purchasing bonds,
+
+155
+00:05:48,980 --> 00:05:49,420
+or funds,
+
+156
+00:05:49,420 --> 00:05:51,180
+you should still be affected by them.
+
+157
+00:05:51,180 --> 00:05:52,140
+This has led to losses.
+
+158
+00:05:52,140 --> 00:05:55,720
+While the absolute decline in bond values can't compare to that of stocks,
+
+159
+00:05:55,720 --> 00:05:59,580
+the expectation for bonds and wealth management products is steady growth.
+
+160
+00:05:59,580 --> 00:06:01,860
+Holders also have a very low risk tolerance,
+
+161
+00:06:01,860 --> 00:06:03,540
+so a sudden drop comes as a shock.
+
+162
+00:06:03,540 --> 00:06:05,200
+Especially a sustained decline
+
+163
+00:06:05,200 --> 00:06:07,300
+can also cause a great deal of panic
+
+164
+00:06:07,300 --> 00:06:09,330
+Let's start with the reasons before we discuss the solutions
+
+165
+00:06:09,330 --> 00:06:11,970
+I think there are two main reasons for the decline in bonds
+
+166
+00:06:11,970 --> 00:06:13,490
+One is that they had risen too much earlier
+
+167
+00:06:13,490 --> 00:06:15,150
+This is the most fundamental reason
+
+168
+00:06:15,150 --> 00:06:18,120
+The capital market never experiences a significant drop without a cause
+
+169
+00:06:18,120 --> 00:06:19,320
+And this applies to bonds as well
+
+170
+00:06:19,320 --> 00:06:21,800
+Let's look at the monthly line chart of the relevant bond index
+
+171
+00:06:21,800 --> 00:06:22,880
+We can clearly see
+
+172
+00:06:22,880 --> 00:06:26,960
+the overall trend of bonds aligns with the characteristic of prolonged bulls and short bears
+
+173
+00:06:26,960 --> 00:06:28,500
+upward momentum is the main theme
+
+174
+00:06:28,500 --> 00:06:30,420
+downward adjustments are minor episodes
+
+175
+00:06:30,420 --> 00:06:32,160
+after each significant rise
+
+176
+00:06:32,160 --> 00:06:34,360
+there follows a period of sideways consolidation
+
+177
+00:06:34,360 --> 00:06:37,020
+the past period has been a super bull market for bonds
+
+178
+00:06:39,880 --> 00:06:42,620
+so recent adjustments are to be expected
+
+179
+00:06:42,620 --> 00:06:44,000
+expectations have improved
+
+180
+00:06:44,000 --> 00:06:46,900
+Bond investment is inherently a conservative type of investment.
+
+181
+00:06:46,900 --> 00:06:48,220
+Everyone is flocking to bond investments.
+
+182
+00:06:48,220 --> 00:06:50,120
+To put it bluntly, it's due to concerns about the macroeconomy.
+
+183
+00:06:50,120 --> 00:06:51,980
+And worries about other investment options.
+
+184
+00:06:51,980 --> 00:06:54,400
+Now, various indicators are gradually recovering.
+
+185
+00:06:54,400 --> 00:06:56,400
+The stock market has also shown signs of a rebound from its lows.
+
+186
+00:06:58,820 --> 00:07:01,980
+So, risk-averse assets are making a mass exodus.
+
+187
+00:07:01,980 --> 00:07:02,920
+Selling off bonds,
+
+188
+00:07:02,920 --> 00:07:04,180
+And moving into other markets.
+
+189
+00:07:04,180 --> 00:07:06,920
+Short-term price fluctuations are also linked to supply and demand dynamics.
+
+190
+00:07:06,920 --> 00:07:08,540
+This, in turn, exacerbates the volatility.
+
+191
+00:07:08,540 --> 00:07:09,320
+After discussing the reasons,
+
+192
+00:07:09,320 --> 00:07:11,620
+What people most want to hear is what to do about it
+
+193
+00:07:11,620 --> 00:07:13,080
+If you're observant enough,
+
+194
+00:07:13,080 --> 00:07:15,710
+the answer is actually hidden in the chart above.
+
+195
+00:07:15,710 --> 00:07:19,210
+We can see that bonds have experienced significant adjustments over the past decade.
+
+196
+00:07:19,210 --> 00:07:20,780
+There have been three distinct periods,
+
+197
+00:07:20,780 --> 00:07:22,300
+the cash crunch in 2016.
+
+198
+00:07:22,300 --> 00:07:24,420
+The pandemic shock in 2020
+
+199
+00:07:24,420 --> 00:07:27,160
+The wealth management market's net value shock in 2022
+
+200
+00:07:27,160 --> 00:07:29,560
+If you look at the year chart, it becomes clearer
+
+201
+00:07:29,560 --> 00:07:32,020
+The recovery from three major bond market corrections
+
+202
+00:07:32,020 --> 00:07:34,660
+The longest one took 253 days
+
+203
+00:07:34,660 --> 00:07:37,680
+But none of them resulted in an annual loss
+
+204
+00:07:37,680 --> 00:07:39,760
+So the answer is quite clear
+
+205
+00:07:39,760 --> 00:07:44,200
+If you have a long-term need for wealth management or bond allocation
+
+206
+00:07:44,200 --> 00:07:46,300
+And you won’t need this money in the short term
+
+207
+00:07:46,300 --> 00:07:47,880
+It won't be needed for at least a year
+
+208
+00:07:47,880 --> 00:07:51,040
+Then the simplest and most practical approach is to do nothing
+
+209
+00:07:51,040 --> 00:07:55,200
+Wait for the valuation to recover. But if you need this money in the short term
+
+210
+00:07:55,200 --> 00:07:57,300
+Especially if you need it within three months
+
+211
+00:07:57,300 --> 00:08:01,140
+I think you can take advantage of a short-term rebound to redeem
+
+212
+00:08:01,140 --> 00:08:04,220
+And then keep it in a savings account or a money market fund
+
+213
+00:08:04,220 --> 00:08:06,180
+After all, the volatility is still ongoing
+
+214
+00:08:06,180 --> 00:08:07,880
+If you really need the money urgently
+
+215
+00:08:07,880 --> 00:08:09,180
+You might incur a larger loss
+
+216
+00:08:09,180 --> 00:08:10,300
+It puts you in a passive position
+
+217
+00:08:10,300 --> 00:08:13,320
+Bonds and wealth management products shouldn't be used for
+
+218
+00:08:13,320 --> 00:08:15,680
+money that you'll need within half a year
+
+219
+00:08:15,680 --> 00:08:19,200
+If this money is intended for stock market investment
+
+220
+00:08:19,200 --> 00:08:20,680
+but you're just waiting for the right opportunity
+
+221
+00:08:20,680 --> 00:08:23,780
+so you temporarily place it in wealth management or bond funds
+
+222
+00:08:23,780 --> 00:08:27,100
+it shows that you have a strong risk tolerance
+
+223
+00:08:27,100 --> 00:08:30,580
+you might as well ignore those minor fluctuations
+
+224
+00:08:30,580 --> 00:08:33,180
+after all, taking advantage of a significant market downturn
+
+225
+00:08:33,180 --> 00:08:34,740
+to buy in at a low price
+
+226
+00:08:34,740 --> 00:08:36,460
+a single day's rebound can
+
+227
+00:08:36,460 --> 00:08:38,940
+easily cover the loss from a year of bond investment
+
+228
+00:08:38,940 --> 00:08:42,220
+Additionally, investors who enjoy stock trading have a habitual mindset
+
+229
+00:08:42,220 --> 00:08:44,059
+that any asset's sharp decline
+
+230
+00:08:44,059 --> 00:08:47,379
+immediately triggers the thought of bottom fishing in bonds
+
+231
+00:08:47,379 --> 00:08:49,900
+I personally don't think there's any real need for bottom fishing
+
+232
+00:08:49,900 --> 00:08:51,940
+even if you truly catch the bottom
+
+233
+00:08:51,940 --> 00:08:53,420
+you'd only make a few percentage points
+
+234
+00:08:53,420 --> 00:08:55,500
+at most a couple of extra percentage points in profit
+
+235
+00:08:55,500 --> 00:08:58,040
+the bond market is about long-term stability
+
+236
+00:08:58,040 --> 00:09:00,550
+not short-term volatility for quick gains
+
+237
+00:09:00,550 --> 00:09:03,310
+so the return on investment for bottom fishing isn't great
+
+238
+00:09:03,310 --> 00:09:05,440
+I personally don't think it's very high
+
+239
+00:09:05,440 --> 00:09:07,860
+That's all for this video.
+
+240
+00:09:07,860 --> 00:09:08,860
+If you found it helpful
+
+241
+00:09:08,860 --> 00:09:11,040
+Please send Danmu 666 to cheer on Niu Niu
+
+242
+00:09:11,040 --> 00:09:11,960
+I'm Leiniu Niu
+
+243
+00:09:11,960 --> 00:09:13,940
+I only share the practical content that you can't find elsewhere.
+
+244
+00:09:13,940 --> 00:09:15,100
+see you next time
+
+245
+00:09:15,100 --> 00:09:15,620
+Bye

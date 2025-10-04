@@ -1,0 +1,871 @@
+1
+00:00:01,260 --> 00:00:02,780
+The market hasn't had much to offer lately.
+
+2
+00:00:02,780 --> 00:00:03,720
+It's even a bit dull.
+
+3
+00:00:03,720 --> 00:00:05,480
+Most sectors are oscillating within a range.
+
+4
+00:00:05,480 --> 00:00:06,780
+But amidst this calm,
+
+5
+00:00:06,780 --> 00:00:10,180
+the innovative drug sector, particularly the innovative drug sector in Hong Kong, has surged strongly.
+
+6
+00:00:10,180 --> 00:00:11,560
+The gains have been quite impressive.
+
+7
+00:00:11,560 --> 00:00:14,180
+Take the Hang Seng Hong Kong Connect Innovative Drug Index as an example,
+
+8
+00:00:14,180 --> 00:00:16,840
+its maximum increase over the past year has exceeded 100%.
+
+9
+00:00:16,840 --> 00:00:20,420
+Outperforming all other assets, including gold, dividends, and bank stocks.
+
+10
+00:00:20,420 --> 00:00:21,540
+the corresponding index fund
+
+11
+00:00:21,540 --> 00:00:22,420
+since its establishment this year
+
+12
+00:00:22,420 --> 00:00:24,979
+has achieved the impressive feat of positive returns every month
+
+13
+00:00:24,979 --> 00:00:27,799
+This stark contrast has sparked the interest of many investors
+
+14
+00:00:27,799 --> 00:00:28,839
+who are now wondering
+
+15
+00:00:28,839 --> 00:00:31,039
+whether innovative drugs could be the key investment theme of the year
+
+16
+00:00:31,039 --> 00:00:35,020
+Today, let's dive deep into what innovative drugs are all about
+
+17
+00:00:35,020 --> 00:00:36,780
+This is the official definition of innovative drugs
+
+18
+00:00:36,780 --> 00:00:38,940
+but I think most people would find it too dense to read
+
+19
+00:00:38,940 --> 00:00:39,880
+For easier understanding
+
+20
+00:00:39,880 --> 00:00:41,080
+let's simplify it
+
+21
+00:00:41,080 --> 00:00:43,160
+we can broadly categorize drugs into two main types
+
+22
+00:00:43,160 --> 00:00:44,710
+generic drugs and innovative drugs
+
+23
+00:00:44,710 --> 00:00:46,170
+the former is like a remake
+
+24
+00:00:46,170 --> 00:00:47,950
+following someone else's script exactly
+
+25
+00:00:47,950 --> 00:00:49,650
+with similar ingredients and effects
+
+26
+00:00:49,650 --> 00:00:50,690
+the advantage is that they are cheaper
+
+27
+00:00:50,690 --> 00:00:52,920
+making basic medications more accessible to more people
+
+28
+00:00:52,920 --> 00:00:54,880
+The latter is like an original big film
+
+29
+00:00:54,880 --> 00:00:57,160
+with all new stories and protagonists
+
+30
+00:00:57,160 --> 00:00:59,880
+specifically targeting those big bosses that old drugs can't handle
+
+31
+00:00:59,880 --> 00:01:00,840
+Dying to Survive
+
+32
+00:01:00,840 --> 00:01:01,660
+In this film
+
+33
+00:01:01,660 --> 00:01:04,200
+the Gleevec produced by the Swiss pharmaceutical company for treating leukemia
+
+34
+00:01:04,200 --> 00:01:05,600
+is considered an innovative drug
+
+35
+00:01:05,600 --> 00:01:07,040
+costing tens of thousands of RMB per bottle
+
+36
+00:01:07,040 --> 00:01:09,540
+while the Indian pharmaceutical company skips the process of independent research and development
+
+37
+00:01:09,540 --> 00:01:11,720
+It just replicated the formula of the original drug
+
+38
+00:01:11,720 --> 00:01:12,700
+which makes it a generic drug
+
+39
+00:01:12,700 --> 00:01:14,050
+costing only a few hundred yuan per bottle
+
+40
+00:01:14,050 --> 00:01:17,039
+Why has the price of new innovative drugs suddenly surged so much
+
+41
+00:01:17,039 --> 00:01:18,999
+This recent surge in the innovative drug sector
+
+42
+00:01:18,999 --> 00:01:20,699
+Niu Niu believes there are several reasons for this
+
+43
+00:01:20,699 --> 00:01:22,360
+Firstly, the force of valuation recovery
+
+44
+00:01:22,360 --> 00:01:23,000
+In the past few years
+
+45
+00:01:23,000 --> 00:01:26,500
+The entire pharmaceutical industry, including innovative drugs, has had a tough time
+
+46
+00:01:26,500 --> 00:01:28,020
+Under the Fed's interest rate hike cycle,
+
+47
+00:01:28,020 --> 00:01:30,200
+the pressure of foreign capital outflow in the Hong Kong stock market has intensified,
+
+48
+00:01:30,200 --> 00:01:32,840
+with the high-valued biotech sector being hit the hardest.
+
+49
+00:01:32,840 --> 00:01:34,900
+Coupled with the pressure of price cuts in medical insurance negotiations,
+
+50
+00:01:34,900 --> 00:01:36,680
+and the tightening of clinical trial regulations,
+
+51
+00:01:36,680 --> 00:01:39,260
+the market is fraught with concerns over the profitability of innovative drugs.
+
+52
+00:01:39,260 --> 00:01:40,800
+These factors combined,
+
+53
+00:01:40,800 --> 00:01:42,800
+have led to a sustained decline in the innovative drug sector,
+
+54
+00:01:42,800 --> 00:01:44,400
+resulting in a significant compression of valuations.
+
+55
+00:01:44,400 --> 00:01:46,100
+Take the Hang Seng Biotechnology Index as an example.
+
+56
+00:01:46,100 --> 00:01:47,540
+Compared to its peak in 2021,
+
+57
+00:01:47,540 --> 00:01:49,820
+even after nearly a year of significant recovery,
+
+58
+00:01:49,820 --> 00:01:51,420
+the valuation is still down by 60%.
+
+59
+00:01:51,420 --> 00:01:53,020
+But the market always has its cycles.
+
+60
+00:01:53,020 --> 00:01:54,580
+As long as the valuation is low enough,
+
+61
+00:01:54,580 --> 00:01:56,100
+it will attract funds to enter the market.
+
+62
+00:01:56,100 --> 00:01:57,640
+In fact, it's not just the innovative drug sector,
+
+63
+00:01:57,640 --> 00:02:00,420
+the entire pharmaceutical sector has seen varying degrees of rebound.
+
+64
+00:02:00,420 --> 00:02:04,940
+Therefore, underestimation is often the most critical catalyst for a sector's surge.
+
+65
+00:02:04,940 --> 00:02:06,950
+Secondly, favorable policy winds have been blowing frequently.
+
+66
+00:02:06,950 --> 00:02:08,070
+Since 2025,
+
+67
+00:02:08,070 --> 00:02:10,230
+policies have brought numerous benefits to innovative drugs.
+
+68
+00:02:10,230 --> 00:02:11,890
+For instance, on January 3, 2025,
+
+69
+00:02:14,120 --> 00:02:14,980
+it was clearly stated that
+
+70
+00:02:14,980 --> 00:02:18,360
+greater support would be provided for the research and innovation of pharmaceuticals and medical devices.
+
+71
+00:02:18,360 --> 00:02:19,920
+full support for major innovations would be ensured,
+
+72
+00:02:19,920 --> 00:02:22,480
+and the efficiency of drug and medical device approvals would be improved.
+
+73
+00:02:22,480 --> 00:02:24,160
+Accelerate the approval and market launch timeline
+
+74
+00:02:27,220 --> 00:02:30,240
+Additionally, the recent draft released by the National Healthcare Security Administration
+
+75
+00:02:30,240 --> 00:02:31,160
+clearly states
+
+76
+00:02:31,160 --> 00:02:32,240
+that new drugs will not be subject to centralized procurement
+
+77
+00:02:32,240 --> 00:02:33,060
+where competition is not sufficient
+
+78
+00:02:33,060 --> 00:02:33,980
+and certain varieties will not be subject to centralized procurement
+
+79
+00:02:33,980 --> 00:02:35,540
+while optimizing the bidding rules
+
+80
+00:02:35,540 --> 00:02:36,980
+to prevent cutthroat low-price competition
+
+81
+00:02:36,980 --> 00:02:39,200
+Protect the reasonable profit margin for innovative drugs
+
+82
+00:02:39,200 --> 00:02:43,100
+These policies support innovative drugs at every stage, from R&D approval to payment and centralized procurement.
+
+83
+00:02:43,100 --> 00:02:44,820
+They provide substantial support for innovative drugs.
+
+84
+00:02:44,820 --> 00:02:47,140
+And they continuously convey to businesses and capital markets that
+
+85
+00:02:47,140 --> 00:02:49,720
+the profitability of innovative drugs will not be artificially suppressed.
+
+86
+00:02:49,720 --> 00:02:51,840
+This undoubtedly reassures the market.
+
+87
+00:02:51,840 --> 00:02:54,080
+Furthermore, leading innovative drug companies have recently
+
+88
+00:02:54,080 --> 00:02:56,180
+secured a series of massive overseas orders one after another,
+
+89
+00:02:56,180 --> 00:02:57,940
+opened up new growth opportunities
+
+90
+00:02:57,940 --> 00:02:58,980
+The combination of these factors
+
+91
+00:02:58,980 --> 00:03:01,620
+It has become a crucial driving force for the sector's growth.
+
+92
+00:03:01,620 --> 00:03:03,020
+The characteristics of innovative drugs.
+
+93
+00:03:03,020 --> 00:03:04,260
+For investors,
+
+94
+00:03:04,260 --> 00:03:05,660
+If you're interested in innovative drugs,
+
+95
+00:03:05,660 --> 00:03:06,720
+You might feel the urge to buy.
+
+96
+00:03:06,720 --> 00:03:09,440
+There are two key features you must be very clear about.
+
+97
+00:03:09,440 --> 00:03:12,600
+One, the industry's characteristics can be summed up in three highs and one long.
+
+98
+00:03:12,600 --> 00:03:14,200
+That is, high investment risk,
+
+99
+00:03:14,200 --> 00:03:15,780
+High profits, and a long cycle.
+
+100
+00:03:15,780 --> 00:03:19,060
+To help everyone better understand the complex process of developing innovative drugs
+
+101
+00:03:19,060 --> 00:03:20,640
+Niu Niu has put together a simplified version
+
+102
+00:03:20,640 --> 00:03:22,800
+Friends who are interested can take a screenshot and save it
+
+103
+00:03:22,800 --> 00:03:25,160
+On average, the development of innovative drugs takes over 10 years
+
+104
+00:03:25,160 --> 00:03:27,140
+The research and development cost exceeds 1 billion US dollars
+
+105
+00:03:27,140 --> 00:03:29,170
+And the success rate of innovative drugs is less than 10%
+
+106
+00:03:29,170 --> 00:03:31,910
+We will still use Gleevec from the movie 'Dying to Survive' as an example
+
+107
+00:03:31,910 --> 00:03:35,100
+It is the first small molecule targeted drug in human history
+
+108
+00:03:35,100 --> 00:03:38,660
+It can precisely control the chromosomal abnormalities in chronic myeloid leukemia patients
+
+109
+00:03:38,660 --> 00:03:40,860
+Its development incurred enormous costs
+
+110
+00:03:40,860 --> 00:03:43,620
+From its discovery by scientists to its research and synthesis
+
+111
+00:03:43,620 --> 00:03:44,960
+To its application in clinical settings
+
+112
+00:03:44,960 --> 00:03:47,920
+It took several billion dollars and half a century
+
+113
+00:03:47,920 --> 00:03:49,760
+Because the innovative drug is protected by patents
+
+114
+00:03:49,760 --> 00:03:50,960
+During the patent period
+
+115
+00:03:50,960 --> 00:03:52,500
+Other companies are unable to produce generics
+
+116
+00:03:52,500 --> 00:03:55,460
+The company can earn substantial profits through exclusive sales
+
+117
+00:03:55,460 --> 00:03:58,640
+This is why they can confidently set prices at tens of thousands of dollars per bottle
+
+118
+00:03:58,640 --> 00:04:01,000
+This allows the corresponding companies to rake in substantial profits.
+
+119
+00:04:01,000 --> 00:04:02,370
+Second, stock price characteristics.
+
+120
+00:04:02,370 --> 00:04:05,050
+This is because developing innovative drugs comes with extremely high uncertainty.
+
+121
+00:04:05,050 --> 00:04:07,710
+Moreover, the pharmaceutical industry is heavily regulated.
+
+122
+00:04:07,710 --> 00:04:09,930
+So any news, policy report
+
+123
+00:04:09,930 --> 00:04:11,500
+or even the departure of a key figure,
+
+124
+00:04:11,500 --> 00:04:14,180
+can have a significant impact on stock prices.
+
+125
+00:04:14,180 --> 00:04:15,700
+Looking at the relevant indices,
+
+126
+00:04:15,700 --> 00:04:18,360
+we see that each fluctuation typically exceeds 50%.
+
+127
+00:04:18,360 --> 00:04:19,620
+For investors who prefer stability
+
+128
+00:04:19,620 --> 00:04:21,899
+this sector might not be suitable for you
+
+129
+00:04:21,899 --> 00:04:24,059
+Innovative drugs are quite similar to semiconductors
+
+130
+00:04:24,059 --> 00:04:26,539
+Many followers commented that innovative drugs are highly volatile.
+
+131
+00:04:26,539 --> 00:04:27,059
+highly capital-intensive
+
+132
+00:04:27,059 --> 00:04:28,419
+and highly uncertain industry
+
+133
+00:04:28,419 --> 00:04:31,340
+This characteristic seems to mirror the semiconductor industry we discussed earlier
+
+134
+00:04:31,340 --> 00:04:33,660
+But NiuNiu believes there is a fundamental difference between the two
+
+135
+00:04:33,660 --> 00:04:36,280
+In the semiconductor field, standing still means falling behind, which is an ironclad rule
+
+136
+00:04:36,280 --> 00:04:37,640
+Once a technological generation gap is formed
+
+137
+00:04:37,640 --> 00:04:39,060
+it often means being completely left behind
+
+138
+00:04:39,060 --> 00:04:41,200
+Toshiba, a storage giant in the 1980s
+
+139
+00:04:41,200 --> 00:04:43,560
+failed to keep up with the transition from 2D to 3D technology
+
+140
+00:04:43,560 --> 00:04:46,440
+its market share plummeted from 40% to 5%
+
+141
+00:04:46,440 --> 00:04:47,940
+Texas Instruments in the 2000s
+
+142
+00:04:47,940 --> 00:04:50,260
+missed the mobile wave of smartphone chips
+
+143
+00:04:50,260 --> 00:04:52,500
+and was forced to exit the mobile processor market
+
+144
+00:04:52,500 --> 00:04:53,580
+in contrast, innovative drugs
+
+145
+00:04:53,580 --> 00:04:56,340
+Technological iteration is more like building with blocks rather than tearing down and starting over.
+
+146
+00:04:56,340 --> 00:04:59,040
+Pfizer's penicillin, developed in the 1950s,
+
+147
+00:04:59,040 --> 00:05:00,800
+remains a front-line medication to this day.
+
+148
+00:05:00,800 --> 00:05:02,300
+Lipitor, introduced in the 1990s,
+
+149
+00:05:02,300 --> 00:05:05,140
+still contributed $1.5 billion in revenue in 2023.
+
+150
+00:05:05,140 --> 00:05:07,160
+The technological advancements in innovative drugs are cumulative.
+
+151
+00:05:07,160 --> 00:05:09,720
+This characteristic allows innovative drug companies to build up their technological expertise,
+
+152
+00:05:09,720 --> 00:05:11,340
+creating a snowball effect.
+
+153
+00:05:11,340 --> 00:05:13,460
+Additionally, there's the 20-year patent protection that comes with it.
+
+154
+00:05:13,460 --> 00:05:16,760
+The vast amount of clinical data and a global sales network
+
+155
+00:05:16,760 --> 00:05:18,720
+have fortified the moat of leading innovative drug companies
+
+156
+00:05:18,720 --> 00:05:22,470
+making it one of the deepest technological barriers in global business history
+
+157
+00:05:22,470 --> 00:05:23,530
+For instance, Pfizer
+
+158
+00:05:23,530 --> 00:05:24,070
+Roche
+
+159
+00:05:24,070 --> 00:05:24,550
+Lilly
+
+160
+00:05:24,550 --> 00:05:25,670
+These giants in innovative drugs
+
+161
+00:05:25,670 --> 00:05:28,840
+have been industry leaders for decades, even a century
+
+162
+00:05:28,840 --> 00:05:29,560
+This disparity
+
+163
+00:05:32,780 --> 00:05:34,980
+And the leading innovators in pharmaceuticals can weather the cycles.
+
+164
+00:05:34,980 --> 00:05:36,580
+The former is a race against time.
+
+165
+00:05:36,580 --> 00:05:38,460
+The latter is making friends with time.
+
+166
+00:05:38,460 --> 00:05:39,720
+Is it worth investing in?
+
+167
+00:05:39,720 --> 00:05:40,380
+What do you think?
+
+168
+00:05:40,380 --> 00:05:43,520
+There are two relatively good ways to participate in investments in innovative drugs.
+
+169
+00:05:43,520 --> 00:05:45,560
+Investors can choose based on their professional background.
+
+170
+00:05:45,560 --> 00:05:46,820
+Select an appropriate path.
+
+171
+00:05:46,820 --> 00:05:48,640
+If you have a background in medicine
+
+172
+00:05:48,640 --> 00:05:50,880
+Especially if you have direct experience in the innovative drug sector
+
+173
+00:05:50,880 --> 00:05:52,920
+you might as well leverage your unique strengths
+
+174
+00:05:52,920 --> 00:05:55,280
+Because you are often more sensitive to industry developments
+
+175
+00:05:55,280 --> 00:05:58,480
+and better able to accurately assess the prospects of drug efficacy and the company's moat
+
+176
+00:05:58,480 --> 00:06:01,620
+Considering the characteristic of the innovative drug industry where the strong tend to get stronger
+
+177
+00:06:01,620 --> 00:06:03,020
+in the promising sub-sectors
+
+178
+00:06:03,020 --> 00:06:04,260
+select a few leading companies
+
+179
+00:06:04,260 --> 00:06:05,780
+when their valuations are relatively reasonable
+
+180
+00:06:05,780 --> 00:06:07,480
+diversify your purchases and hold them for the long term
+
+181
+00:06:07,480 --> 00:06:09,289
+It should be a decent strategy.
+
+182
+00:06:09,289 --> 00:06:11,849
+For ordinary investors without a medical background,
+
+183
+00:06:11,849 --> 00:06:14,340
+the professional threshold for the innovative drug sector is indeed quite high.
+
+184
+00:06:14,340 --> 00:06:15,140
+In such a scenario,
+
+185
+00:06:15,140 --> 00:06:17,980
+index funds mentioned earlier become a safer choice.
+
+186
+00:06:17,980 --> 00:06:19,780
+It can share in the growth benefits of the industry
+
+187
+00:06:19,780 --> 00:06:22,440
+while avoiding the investment blind spots caused by professional barriers.
+
+188
+00:06:22,440 --> 00:06:23,820
+Additionally, it's worth noting that
+
+189
+00:06:23,820 --> 00:06:26,600
+Hong Kong Stock Exchange-listed innovative drug ETFs compared to similar products in the A-share market
+
+190
+00:06:26,600 --> 00:06:27,780
+There's a trading advantage
+
+191
+00:06:27,780 --> 00:06:29,120
+which is T plus zero
+
+192
+00:06:29,120 --> 00:06:30,940
+meaning you can buy and sell on the same day
+
+193
+00:06:30,940 --> 00:06:33,640
+It's good news for short-term investors.
+
+194
+00:06:33,640 --> 00:06:35,510
+but NiuNiu has to give a reminder
+
+195
+00:06:35,510 --> 00:06:37,610
+although the prospects of the innovative drug industry are broad
+
+196
+00:06:37,610 --> 00:06:38,450
+with policy relaxation
+
+197
+00:06:38,450 --> 00:06:39,850
+and relatively reasonable valuations
+
+198
+00:06:39,850 --> 00:06:42,050
+the short-term rise has been quite significant
+
+199
+00:06:42,050 --> 00:06:43,630
+which is a risk in itself
+
+200
+00:06:43,630 --> 00:06:45,550
+even if there is a slight pullback in the short term
+
+201
+00:06:45,550 --> 00:06:46,890
+compared to the innovative drug sector
+
+202
+00:06:46,890 --> 00:06:48,690
+which can fluctuate by 50% at any moment
+
+203
+00:06:48,690 --> 00:06:51,400
+the current pullback seems somewhat less attractive
+
+204
+00:06:51,400 --> 00:06:52,720
+this highly volatile index
+
+205
+00:06:52,720 --> 00:06:55,700
+presents great value buying opportunities from time to time
+
+206
+00:06:55,700 --> 00:06:56,860
+all you need is patience
+
+207
+00:06:56,860 --> 00:06:58,560
+there will never be a shortage of opportunities to buy low
+
+208
+00:06:58,560 --> 00:06:59,700
+don't rush into it
+
+209
+00:06:59,700 --> 00:07:01,100
+if you really have a long-term positive outlook
+
+210
+00:07:01,100 --> 00:07:03,360
+Keep a close eye on the daily updated valuation data by Niuniu.
+
+211
+00:07:03,360 --> 00:07:05,820
+and consider using the 4% dollar-cost averaging method to enter the market gradually
+
+212
+00:07:05,820 --> 00:07:08,110
+which might be a better choice
+
+213
+00:07:08,110 --> 00:07:11,290
+Alright, that's all for this video.
+
+214
+00:07:11,290 --> 00:07:12,270
+if you find it helpful
+
+215
+00:07:12,270 --> 00:07:14,140
+Please send Danmu 666 to cheer on.
+
+216
+00:07:14,140 --> 00:07:15,000
+I'm 006
+
+217
+00:07:15,000 --> 00:07:16,960
+I only share the valuable content that you can't find elsewhere.
+
+218
+00:07:16,960 --> 00:07:18,880
+I'll be waiting for your comment in the comment section.

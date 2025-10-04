@@ -1,0 +1,967 @@
+1
+00:00:01,240 --> 00:00:02,400
+Warren Buffett once said
+
+2
+00:00:02,400 --> 00:00:04,780
+If my students ask me how they should learn to invest
+
+3
+00:00:04,780 --> 00:00:07,240
+I believe they only need to study two courses
+
+4
+00:00:07,240 --> 00:00:08,379
+which would be more than enough
+
+5
+00:00:08,379 --> 00:00:10,239
+one is how to deal with market fluctuations
+
+6
+00:00:10,239 --> 00:00:12,279
+and the other is how to value a company
+
+7
+00:00:12,279 --> 00:00:15,190
+This brief statement encapsulates all the secrets of investing
+
+8
+00:00:15,190 --> 00:00:16,330
+The well-known phrase
+
+9
+00:00:16,330 --> 00:00:17,630
+Be fearful when others are greedy
+
+10
+00:00:17,630 --> 00:00:19,170
+When others are greedy, I am fearful
+
+11
+00:00:19,170 --> 00:00:22,060
+which is the best illustration of how to face market volatility
+
+12
+00:00:22,060 --> 00:00:25,180
+Regarding the valuation of companies and the much-discussed P/E ratio
+
+13
+00:00:25,180 --> 00:00:26,700
+and other metrics like the P/B ratio
+
+14
+00:00:26,700 --> 00:00:30,420
+the only method Buffett endorses for valuing a company is DCF
+
+15
+00:00:30,420 --> 00:00:32,840
+or the Discounted Cash Flow method
+
+16
+00:00:32,840 --> 00:00:34,460
+For ordinary investors
+
+17
+00:00:34,460 --> 00:00:36,620
+there's absolutely no need to memorize these complex formulas
+
+18
+00:00:36,620 --> 00:00:39,500
+Because savvy Wall Street institutions have long acted on this principle
+
+19
+00:00:39,500 --> 00:00:41,200
+We have developed a stock selection strategy
+
+20
+00:00:41,200 --> 00:00:44,660
+which is commonly known as the Cash Cow Index
+
+21
+00:00:44,660 --> 00:00:45,860
+due to its consistently strong performance over the long term
+
+22
+00:00:45,860 --> 00:00:47,960
+it has shown remarkable stability during market downturns
+
+23
+00:00:47,960 --> 00:00:50,100
+and thus has been introduced to the domestic market in recent years
+
+24
+00:00:50,100 --> 00:00:51,840
+the backtesting data clearly shows
+
+25
+00:00:51,840 --> 00:00:54,560
+that this index has performed well in the volatile and declining A-share market
+
+26
+00:00:57,280 --> 00:00:59,540
+and after the market plunge caused by the tariff war
+
+27
+00:00:59,540 --> 00:01:02,640
+the recovery speed of this index fund has been particularly impressive
+
+28
+00:01:02,640 --> 00:01:04,180
+Is it sheer luck
+
+29
+00:01:04,180 --> 00:01:05,400
+or genuine skill
+
+30
+00:01:05,400 --> 00:01:08,170
+today let's uncover its mysterious veil together
+
+31
+00:01:08,170 --> 00:01:10,870
+many novice investors have certainly marveled
+
+32
+00:01:10,870 --> 00:01:13,290
+free cash flow, each word seems familiar
+
+33
+00:01:13,290 --> 00:01:14,990
+but put together it becomes completely baffling
+
+34
+00:01:14,990 --> 00:01:17,200
+in fact, it can be explained in one sentence
+
+35
+00:01:17,200 --> 00:01:18,580
+in the course of business operations
+
+36
+00:01:18,580 --> 00:01:21,380
+after deducting expenses for normal operations and necessary expenditures
+
+37
+00:01:21,380 --> 00:01:24,680
+The remaining cash available for discretionary use is known as free cash flow.
+
+38
+00:01:24,680 --> 00:01:25,600
+Let me give you an example, Niu Niu.
+
+39
+00:01:25,600 --> 00:01:27,200
+Suppose you open a bubble tea shop.
+
+40
+00:01:27,200 --> 00:01:28,060
+At the end of the year, you do the accounts.
+
+41
+00:01:28,060 --> 00:01:29,540
+You find that the profit is 50,000 yuan.
+
+42
+00:01:29,540 --> 00:01:31,520
+But the shop next door has upgraded its equipment.
+
+43
+00:01:31,520 --> 00:01:32,400
+Their bubble tea tastes better.
+
+44
+00:01:32,400 --> 00:01:33,260
+And they can serve orders faster.
+
+45
+00:01:33,260 --> 00:01:34,260
+To keep from losing business,
+
+46
+00:01:34,260 --> 00:01:36,780
+You need to spend 30,000 yuan to buy the same equipment.
+
+47
+00:01:36,780 --> 00:01:38,480
+This money can't be spent casually.
+
+48
+00:01:38,480 --> 00:01:40,220
+So, although the profit is 50,000 yuan,
+
+49
+00:01:40,220 --> 00:01:44,009
+the truly disposable free cash flow is actually only 20,000 yuan.
+
+50
+00:01:44,009 --> 00:01:47,669
+The free cash flow index screens for listed companies on the Shanghai, Shenzhen, and Beijing exchanges
+
+51
+00:01:47,669 --> 00:01:51,760
+with higher and more stable free cash flow levels.
+
+52
+00:01:51,760 --> 00:01:55,420
+The securities form a collection that characterizes the index.
+
+53
+00:01:55,420 --> 00:01:56,880
+If I were to summarize it in three words,
+
+54
+00:01:56,880 --> 00:01:59,440
+Niu Niu thinks the most fitting would be 'attractive returns'.
+
+55
+00:01:59,440 --> 00:02:00,300
+The performance is genuine.
+
+56
+00:02:00,300 --> 00:02:01,390
+Portfolio adjustments are agile.
+
+57
+00:02:01,390 --> 00:02:03,670
+Talking about the index without considering returns is just being disingenuous.
+
+58
+00:02:03,670 --> 00:02:05,230
+Even the most coherent stock selection logic
+
+59
+00:02:05,230 --> 00:02:06,990
+still needs to be tested in the real market.
+
+60
+00:02:06,990 --> 00:02:08,810
+From the above definition, we observe that
+
+61
+00:02:08,810 --> 00:02:11,770
+the index excludes the financial and real estate sectors, which have
+
+62
+00:02:11,770 --> 00:02:14,510
+extremely unstable and highly cyclical financial data.
+
+63
+00:02:14,510 --> 00:02:17,070
+The top three industries in the index are oil.
+
+64
+00:02:17,070 --> 00:02:18,180
+Home appliances and machinery
+
+65
+00:02:18,180 --> 00:02:21,760
+Additionally, the index incorporates the ROOE, which is Warren Buffett's favorite metric
+
+66
+00:02:21,760 --> 00:02:23,860
+that is, the return on equity indicator
+
+67
+00:02:23,860 --> 00:02:25,120
+to ensure the stability of performance
+
+68
+00:02:25,120 --> 00:02:26,620
+which adds another layer of protection
+
+69
+00:02:26,620 --> 00:02:29,260
+So, how has the index performed since its inception?
+
+70
+00:02:29,260 --> 00:02:30,600
+By backtesting historical trends
+
+71
+00:02:33,320 --> 00:02:35,320
+and comparing it with the performance benchmark, the CSI 300
+
+72
+00:02:35,320 --> 00:02:38,160
+as well as the increasingly popular CSI Dividend Index in recent years
+
+73
+00:02:38,160 --> 00:02:39,540
+The increase is even more impressive
+
+74
+00:02:39,540 --> 00:02:42,620
+The annualized return since its inception has reached 16%
+
+75
+00:02:42,620 --> 00:02:44,740
+When we break down the sources of excess returns
+
+76
+00:02:44,740 --> 00:02:47,060
+we find that in addition to the impact of the stock selection logic itself
+
+77
+00:02:47,060 --> 00:02:48,740
+there is also a neutral influencing factor
+
+78
+00:02:48,740 --> 00:02:50,980
+which is the highly concentrated holdings of this index
+
+79
+00:02:50,980 --> 00:02:53,020
+The reason it's defined as a neutral influencing factor
+
+80
+00:02:53,020 --> 00:02:55,740
+is that when the major stocks perform exceptionally well
+
+81
+00:02:55,740 --> 00:02:57,140
+the returns can be surprisingly good
+
+82
+00:02:57,140 --> 00:02:58,840
+When the warrant stocks perform poorly,
+
+83
+00:02:58,840 --> 00:03:00,700
+it can also lead to more pronounced volatility.
+
+84
+00:03:00,700 --> 00:03:02,160
+As we expected,
+
+85
+00:03:02,160 --> 00:03:03,840
+the volatility of the free cash flow index
+
+86
+00:03:03,840 --> 00:03:05,860
+is the highest among these indices.
+
+87
+00:03:05,860 --> 00:03:08,920
+So, this point needs to be taken seriously by everyone.
+
+88
+00:03:08,920 --> 00:03:10,010
+Performance is genuine.
+
+89
+00:03:10,010 --> 00:03:11,750
+Many investors have a misconception
+
+90
+00:03:11,750 --> 00:03:13,570
+that they often equate a company's net profit
+
+91
+00:03:13,570 --> 00:03:15,030
+It is considered the most crucial financial metric
+
+92
+00:03:15,030 --> 00:03:17,080
+However, anyone with a basic understanding of finance knows
+
+93
+00:03:17,080 --> 00:03:20,580
+that the net profit in financial statements is calculated on an accrual basis
+
+94
+00:03:20,580 --> 00:03:22,360
+not on a cash basis
+
+95
+00:03:22,360 --> 00:03:24,400
+This method of calculation has certain limitations
+
+96
+00:03:24,400 --> 00:03:28,100
+as it can be used to beautify or even manipulate financial statements
+
+97
+00:03:28,100 --> 00:03:31,080
+For example, Company A signed a contract worth one million last year
+
+98
+00:03:31,080 --> 00:03:33,460
+but has not yet received payment as of this year
+
+99
+00:03:33,460 --> 00:03:35,360
+According to the principles of accrual accounting
+
+100
+00:03:35,360 --> 00:03:38,220
+The income statement might record this one million as revenue.
+
+101
+00:03:38,220 --> 00:03:40,140
+Thus, increasing the company's net profit.
+
+102
+00:03:40,140 --> 00:03:42,020
+However, this is actually misleading.
+
+103
+00:03:42,020 --> 00:03:44,620
+Because the company hasn't actually received the payment.
+
+104
+00:03:44,620 --> 00:03:46,940
+Its cash flow situation hasn't improved.
+
+105
+00:03:46,940 --> 00:03:48,460
+This is a potential issue with accrual accounting
+
+106
+00:03:48,460 --> 00:03:51,610
+In the preparation of financial statements.
+
+107
+00:03:51,610 --> 00:03:54,330
+If you use free cash flow to assess a company's financial health,
+
+108
+00:03:54,330 --> 00:03:56,450
+You can avoid the problems associated with accrual accounting.
+
+109
+00:03:56,450 --> 00:03:58,810
+Financial data is also more accurate and reliable
+
+110
+00:03:58,810 --> 00:04:00,850
+Many companies report impressive profits
+
+111
+00:04:00,850 --> 00:04:01,770
+but end up going bankrupt
+
+112
+00:04:01,770 --> 00:04:04,430
+because profits only reflect the figures on the books
+
+113
+00:04:04,430 --> 00:04:06,680
+without actual cash inflows
+
+114
+00:04:06,680 --> 00:04:08,400
+Warren Buffett has explained this phenomenon
+
+115
+00:04:08,400 --> 00:04:10,900
+Cash for a company is like oxygen
+
+116
+00:04:10,900 --> 00:04:12,800
+without it, even with high profits
+
+117
+00:04:12,800 --> 00:04:14,470
+survival becomes difficult
+
+118
+00:04:14,470 --> 00:04:15,660
+Agile portfolio adjustments
+
+119
+00:04:15,660 --> 00:04:18,340
+Healthy financial data often requires several years
+
+120
+00:04:18,340 --> 00:04:19,940
+or even a decade of accumulation
+
+121
+00:04:19,940 --> 00:04:21,660
+However, the deterioration of financial data
+
+122
+00:04:21,660 --> 00:04:23,960
+can occur within just a few months
+
+123
+00:04:23,960 --> 00:04:24,660
+Given this
+
+124
+00:04:24,660 --> 00:04:27,940
+the index focuses on the free cash flow status over the past year
+
+125
+00:04:27,940 --> 00:04:30,240
+This makes its rebalancing cycle relatively frequent
+
+126
+00:04:30,240 --> 00:04:31,799
+adjusting once per quarter
+
+127
+00:04:31,799 --> 00:04:34,419
+I define this agile portfolio rebalancing as a characteristic
+
+128
+00:04:34,419 --> 00:04:35,159
+rather than an advantage
+
+129
+00:04:35,159 --> 00:04:36,730
+because it has a dual nature
+
+130
+00:04:36,730 --> 00:04:38,510
+Its benefits are obvious
+
+131
+00:04:38,510 --> 00:04:39,810
+allowing for more timely
+
+132
+00:04:39,810 --> 00:04:43,500
+accurate and efficient warnings of potential financial risks
+
+133
+00:04:43,500 --> 00:04:45,400
+like a sharp detector
+
+134
+00:04:45,400 --> 00:04:48,919
+sensing the hidden landmines deep within the finances
+
+135
+00:04:48,919 --> 00:04:50,419
+but the drawbacks are also significant
+
+136
+00:04:50,419 --> 00:04:51,919
+Frequent portfolio adjustments
+
+137
+00:04:51,919 --> 00:04:54,440
+and the dividend yield of related stocks is usually high
+
+138
+00:04:54,440 --> 00:04:56,900
+can result in holding some stocks for less than a year
+
+139
+00:04:56,900 --> 00:04:58,740
+requiring the payment of higher dividend taxes
+
+140
+00:04:58,740 --> 00:05:01,470
+which in turn negatively impacts investment returns
+
+141
+00:05:01,470 --> 00:05:03,050
+Of course, there's no perfect index
+
+142
+00:05:03,050 --> 00:05:04,450
+even with such impressive returns
+
+143
+00:05:04,450 --> 00:05:05,640
+it has its drawbacks
+
+144
+00:05:05,640 --> 00:05:07,040
+the most critical ones being two
+
+145
+00:05:07,040 --> 00:05:08,880
+The valuation is not a strong reference.
+
+146
+00:05:08,880 --> 00:05:10,180
+This shouldn't be hard to understand.
+
+147
+00:05:10,180 --> 00:05:12,960
+The corresponding tracked funds were all released recently.
+
+148
+00:05:12,960 --> 00:05:13,940
+Past valuations
+
+149
+00:05:13,940 --> 00:05:15,220
+are mainly based on back-tested data.
+
+150
+00:05:15,220 --> 00:05:16,600
+So the validity of the reference
+
+151
+00:05:16,600 --> 00:05:18,540
+is much weaker compared to indices that have been established for over 10 years.
+
+152
+00:05:18,540 --> 00:05:19,780
+Naturally, it's much weaker.
+
+153
+00:05:19,780 --> 00:05:22,100
+This is less useful for those who make investment decisions based on valuations.
+
+154
+00:05:22,100 --> 00:05:23,419
+There will be some impact
+
+155
+00:05:23,419 --> 00:05:25,659
+The bull market will outperform the market
+
+156
+00:05:25,659 --> 00:05:27,499
+2020 was considered a small bull market
+
+157
+00:05:27,499 --> 00:05:29,339
+The returns clearly outpaced the CSI 300
+
+158
+00:05:29,339 --> 00:05:30,800
+This can also be seen as a reasonable outcome
+
+159
+00:05:30,800 --> 00:05:33,160
+After all, no index can outperform the market in every situation
+
+160
+00:05:33,160 --> 00:05:34,800
+It can't always beat the market
+
+161
+00:05:34,800 --> 00:05:36,960
+If it outperformed in both bull and bear markets
+
+162
+00:05:36,960 --> 00:05:38,800
+Investing would be too easy
+
+163
+00:05:38,800 --> 00:05:40,740
+The point of saying this is to remind everyone
+
+164
+00:05:40,740 --> 00:05:43,200
+even the best funds shouldn't be invested in solely
+
+165
+00:05:43,200 --> 00:05:44,940
+otherwise, if the market style shifts
+
+166
+00:05:44,940 --> 00:05:46,940
+you'll find holding them quite painful
+
+167
+00:05:46,940 --> 00:05:49,180
+answers to the related questions
+
+168
+00:05:49,180 --> 00:05:51,660
+first, the primary question is about the focus during a bear market
+
+169
+00:05:51,660 --> 00:05:53,860
+what's the difference between a stable approach and the CSI Dividend Index
+
+170
+00:05:53,860 --> 00:05:55,420
+aside from the differences mentioned above
+
+171
+00:05:55,420 --> 00:05:58,120
+NiuNiu has also thoughtfully provided a detailed comparison of the two
+
+172
+00:05:58,120 --> 00:06:00,340
+Whether it's the free cash flow index or the dividend index,
+
+173
+00:06:00,340 --> 00:06:03,660
+the primary reason they often outperform in bear markets is
+
+174
+00:06:03,660 --> 00:06:06,010
+the financial health of their constituent stocks is relatively robust,
+
+175
+00:06:06,010 --> 00:06:09,450
+allowing them to provide stable and substantial dividends to investors.
+
+176
+00:06:09,450 --> 00:06:11,550
+When risk appetite is low,
+
+177
+00:06:11,550 --> 00:06:14,020
+these indices tend to attract risk-averse capital.
+
+178
+00:06:14,020 --> 00:06:16,000
+The former, however, focuses on the dividend yield,
+
+179
+00:06:16,000 --> 00:06:18,260
+which is currently around 6%,
+
+180
+00:06:18,260 --> 00:06:21,540
+regardless of whether the dividend funds come from operations or external borrowing.
+
+181
+00:06:21,540 --> 00:06:22,520
+As long as the dividend is high
+
+182
+00:06:22,520 --> 00:06:23,960
+it stands a chance of being selected
+
+183
+00:06:23,960 --> 00:06:26,220
+but the latter has a dividend yield of only around 3%
+
+184
+00:06:26,220 --> 00:06:28,420
+what he values more is free cash flow
+
+185
+00:06:28,420 --> 00:06:31,160
+many companies, despite having ample cash flow
+
+186
+00:06:31,160 --> 00:06:32,500
+choose not to pay dividends
+
+187
+00:06:32,500 --> 00:06:35,040
+especially rapidly growing tech firms
+
+188
+00:06:35,040 --> 00:06:36,900
+which often hold tens of billions in cash reserves
+
+189
+00:06:36,900 --> 00:06:38,500
+but rarely distribute dividends
+
+190
+00:06:38,500 --> 00:06:41,770
+Which of the several free cash flow indices should we choose?
+
+191
+00:06:41,770 --> 00:06:44,670
+Currently, there are two mainstream free cash flow indices in the A-share market.
+
+192
+00:06:44,670 --> 00:06:46,350
+One is the ChinaBond Free Cash Flow Index.
+
+193
+00:06:46,350 --> 00:06:48,060
+The other is the FTSE Free Cash Flow Index.
+
+194
+00:06:48,060 --> 00:06:51,360
+The index providers and their focuses differ.
+
+195
+00:06:51,360 --> 00:06:54,000
+But NiuNiu believes that due to similar stock selection logic at the core,
+
+196
+00:06:54,000 --> 00:06:56,430
+the differences are minor.
+
+197
+00:06:56,430 --> 00:06:59,350
+The overlap in constituent stocks and long-term performance trends,
+
+198
+00:06:59,350 --> 00:07:00,990
+both support this point.
+
+199
+00:07:00,990 --> 00:07:03,290
+For investors who are bullish on this type of index,
+
+200
+00:07:03,290 --> 00:07:05,310
+choosing just one would suffice.
+
+201
+00:07:05,310 --> 00:07:08,160
+However, specific fund selection requires extra attention.
+
+202
+00:07:08,160 --> 00:07:09,520
+While they are all index funds,
+
+203
+00:07:09,520 --> 00:07:11,900
+the differences in management fees can be quite significant.
+
+204
+00:07:11,900 --> 00:07:14,040
+For instance, the lowest management fee
+
+205
+00:07:14,040 --> 00:07:16,580
+is less than one-third of the highest one.
+
+206
+00:07:16,580 --> 00:07:17,560
+Lastly, a reminder:
+
+207
+00:07:17,560 --> 00:07:20,140
+many investors are drawn to indices that promise steady and reliable returns.
+
+208
+00:07:20,140 --> 00:07:20,840
+I have a strong preference for
+
+209
+00:07:20,840 --> 00:07:24,140
+especially in recent years when the market has been in a volatile downturn
+
+210
+00:07:24,140 --> 00:07:26,700
+some investors have shifted their entire portfolio to
+
+211
+00:07:26,700 --> 00:07:28,420
+these types of resilient assets
+
+212
+00:07:28,420 --> 00:07:30,740
+but Ning thinks it’s a bit too concentrated
+
+213
+00:07:30,740 --> 00:07:33,080
+the market’s bull and bear cycles are constantly alternating
+
+214
+00:07:33,080 --> 00:07:34,540
+while we can’t predict them
+
+215
+00:07:34,540 --> 00:07:37,590
+we can still actively manage through them with a well-balanced allocation
+
+216
+00:07:37,590 --> 00:07:40,430
+if I had to give a configuration recommendation
+
+217
+00:07:40,430 --> 00:07:42,810
+I will still follow the previous configuration logic
+
+218
+00:07:42,810 --> 00:07:46,160
+using the core and satellite strategy as the cornerstone
+
+219
+00:07:46,160 --> 00:07:47,580
+with a position size of no less than 60%
+
+220
+00:07:47,580 --> 00:07:49,480
+for example, 30% in broad-based indices
+
+221
+00:07:49,480 --> 00:07:51,100
+15% in dividend indices
+
+222
+00:07:51,100 --> 00:07:53,590
+and 15% in free cash flow indices
+
+223
+00:07:53,590 --> 00:07:56,030
+the remaining 40% can be allocated to satellite positions
+
+224
+00:07:56,030 --> 00:07:58,900
+spread across technology, consumer goods, and healthcare sectors
+
+225
+00:07:58,900 --> 00:08:02,060
+the purpose of this is to seek excess returns with the satellite positions
+
+226
+00:08:02,060 --> 00:08:03,850
+while the core positions smooth out volatility
+
+227
+00:08:03,850 --> 00:08:06,050
+especially with the inclusion of dividend and free cash flow
+
+228
+00:08:06,050 --> 00:08:07,250
+these types of indices that are more resilient to downturns
+
+229
+00:08:07,250 --> 00:08:08,799
+will further reduce volatility
+
+230
+00:08:08,799 --> 00:08:10,879
+the reason why ordinary investors fail to achieve
+
+231
+00:08:10,879 --> 00:08:12,739
+long-term returns consistent with indices
+
+232
+00:08:12,739 --> 00:08:15,620
+is mainly due to their inability to withstand excessive market fluctuations
+
+233
+00:08:15,620 --> 00:08:16,700
+by making such allocations
+
+234
+00:08:16,700 --> 00:08:19,220
+the overall holding experience can be significantly improved
+
+235
+00:08:19,220 --> 00:08:20,940
+resulting in a favorable investment outcome
+
+236
+00:08:20,940 --> 00:08:23,850
+which then becomes a natural progression
+
+237
+00:08:24,050 --> 00:08:27,110
+Alright, that's all the content for this video.
+
+238
+00:08:27,110 --> 00:08:28,090
+if you find it helpful
+
+239
+00:08:28,090 --> 00:08:30,020
+Please send Danmu 666 to cheer on.
+
+240
+00:08:30,020 --> 00:08:30,840
+I am 006
+
+241
+00:08:30,840 --> 00:08:32,780
+I only share the practical content that you can't find elsewhere.
+
+242
+00:08:32,780 --> 00:08:34,720
+I'll be waiting for you in the comments section.
